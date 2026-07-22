@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company JP — Investment Advisory</title>
+  <meta name="description" content="Company JP | Investment Advisory" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- 나눔명조 폰트 (Google Fonts 제공) -->
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      font-family: 'Nanum Myeongjo', serif;
+      color: #f5f2e9;
+      /* ✏️ 배경 사진 — 아래 url(...) 안의 주소를 원하는 사진 주소로 바꾸면 교체됩니다.
+         사진 위에 어두운 막을 씌워 글자가 잘 보이게 처리했습니다. */
+      background:
+        linear-gradient(rgba(10, 14, 22, 0.62), rgba(10, 14, 22, 0.78)),
+        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80')
+        center / cover no-repeat fixed,
+        #0a0e16; /* 사진이 로드되지 않을 때의 대비 배경색 */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 24px;
+    }
+    /* ✏️ 회사 이름 */
+    h1 {
+      font-weight: 800;
+      font-size: clamp(44px, 9vw, 88px);
+      letter-spacing: 0.06em;
+      color: #d4af37; /* 골드 */
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+      line-height: 1.15;
+    }
+    /* ✏️ 회사 설명 — 회사 이름의 50% 크기 */
+    .tagline {
+      margin-top: 18px;
+      font-weight: 400;
+      font-size: clamp(22px, 4.5vw, 44px);
+      letter-spacing: 0.14em;
+      color: #e9e4d4;
+    }
+    footer {
+      padding: 36px 24px 44px;
+      display: flex;
+      justify-content: center;
+    }
+    /* ✏️ 하단 이메일 접속 링크 */
+    .email-access {
+      font-size: 16px;
+      letter-spacing: 0.18em;
+      color: #d4af37;
+      text-decoration: none;
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      padding: 13px 34px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .email-access:hover,
+    .email-access:focus-visible {
+      background-color: #d4af37;
+      color: #10141c;
+      outline: none;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      main > * { animation: fade 1s ease both; }
+      .tagline { animation-delay: 0.25s; }
+      @keyframes fade {
+        from { opacity: 0; transform: translateY(12px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Company JP</h1>
+    <p class="tagline">Investment&#8211;Advisory</p>
+  </main>
+
+  <footer>
+    <a class="email-access" href="https://office.hiworks.com" target="_blank" rel="noopener">Email Access</a>
+  </footer>
+</body>
+</html>
